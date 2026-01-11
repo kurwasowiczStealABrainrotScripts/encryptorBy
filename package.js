@@ -1,0 +1,9 @@
+{
+  "name": "webhook-encryptor",
+  "version": "1.0.0",
+  "type": "commonjs",
+  "main": "index.js",
+  "dependencies": {
+    "discord.js": "^14.14.1"
+  }
+}
